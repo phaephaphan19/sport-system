@@ -1,0 +1,53 @@
+/* ตั้งค่าพื้นฐาน */
+body {
+    display: flex;
+    background-color: #f0cddd;
+    justify-content: center; /* จัดกลางแนวนอน */
+    align-items: center; /* จัดกลางแนวตั้ง */
+    min-height: 100vh;   /* ให้สูงเท่าหน้าจอ */
+    margin: 0;
+}
+
+
+/* Navbar */
+nav {
+    width: 100%;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.blue {
+    color: #287bff;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    margin-right: 100px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    color: #287bff;
+}
